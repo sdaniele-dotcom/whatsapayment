@@ -9,11 +9,15 @@
  * The DRE number here is taken from the What's a Payment brand guide (v1,
  * November 2026), which prints it on its own sample flyer.
  *
- * The company NMLS is 169136. The brand guide's sample flyer prints 2332050,
- * which is Shannon Daniele's individual MLO number, not the company's —
- * confirmed by Shannon. An individual's number published as the licensed
- * entity's is a disclosure error, not a typo, so the brand guide is wrong
- * here and this file does not follow it.
+ * The company NMLS is 2332050 — the number the brand guide's sample flyer
+ * prints, which turned out to be right. Shannon Daniele's individual MLO
+ * licence is 169136.
+ *
+ * This comment previously said the reverse, and said it was confirmed. It
+ * was not: a compliance review had flagged 2332050 as *possibly* an
+ * individual's, that was read as settled, and all three repos were changed
+ * to match. Shannon then corrected it. The README's open item "Settle the
+ * company NMLS" was the right instinct and is now closed the other way.
  */
 export const site = {
   brand: "What's a Payment",
@@ -27,7 +31,7 @@ export const site = {
 
   // ── The licensed entity ───────────────────────────────────────────
   licensee: "Crush Mortgage Corp",
-  companyNmls: "169136",
+  companyNmls: "2332050",
   dreLicense: "02142680",
   caLicenseLine:
     "Real estate broker, California Department of Real Estate, License #02142680",

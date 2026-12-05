@@ -37,16 +37,21 @@ browser; nothing on this site reads or writes data.
       showing the phone number and email address. Afterwards, replace the
       address in `site.formEndpoint` with the alias hash FormSubmit issues, so
       the inbox is not sitting in the page source for scrapers.
-- [ ] **Settle the company NMLS.** `site.companyNmls` is `2332050`, taken from
-      the brand guide, which prints it on its own sample flyer. The
-      `crushit` repo's config disagrees — it records `169136` as the company
-      NMLS and `2332050` as an individual loan officer's — and
-      `crushmortgage/lib/env.ts` carries a comment noting that a compliance
-      review assumed the latter. One of the three is wrong and it is not a
-      judgement call for code to make.
-- [ ] **Check the phone number.** `site.phone` is `(562) 256-5779`, matching
-      the brand guide and the team data. `crushit/src/lib/site.ts` lists
-      `(562) 317-6112`. Same question as above.
+- [x] ~~**Settle the company NMLS.**~~ Settled by Shannon: **2332050 is the
+      company's; 169136 is her individual MLO licence.** The brand guide's
+      sample flyer was right. This item was briefly closed the *wrong* way —
+      a compliance review had flagged 2332050 as possibly an individual's,
+      that was taken as confirmation, and all three repos were swapped to
+      169136 before Shannon corrected it. All three now read 2332050 for the
+      company.
+      **Still not verified against NMLS Consumer Access**, which is the only
+      check that does not rest on someone remembering. Worth doing before a
+      print run, because no test can fail on the wrong one: both are
+      seven-digit IDs and either renders a well-formed disclosure.
+- [x] ~~**Check the phone number.**~~ `(562) 317-6112` is the main office
+      line and `(562) 256-5779` is Shannon's direct — confirmed by Shannon.
+      `site.phone` is the office number; her direct line appears only on her
+      own entry in the team list on `/about`.
 
 ## Notes on the content
 
